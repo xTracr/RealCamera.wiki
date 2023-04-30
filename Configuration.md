@@ -25,9 +25,11 @@ While it is recommended to keep these options enabled, they may occasionally res
 These three options only apply in `Binding Mode`.
 If the Mod Model Compat option is enabled, the game will try to find the corresponding model part of the model mod based on `Mod Model Part` and `Model Mod ID` values. If the game fails to find it, it will automatically use the config in `Binding Mode` category.  
 The following are the valid values for `Model Mod ID` and `Mod Model Part`. (**Please note the capitalization**) 
-| Model Mod ID | Mod Model Part | Minecraft Version & Loader | Real Camera Version | Notes |
-| :----------: | :------------- | :------------------------: | :-----------------: | :---: |
-| minecraft | head<br>hat<br>body<br>rightArm<br>leftArm<br>rightArm<br>leftLeg<br>rightLeg<br>leftSleeve<br>rightSleeve<br>leftPants<br>rightPants<br>jacket | all & both | >=0.4.0 | |
-| epicfight | Root<br>Thigh_R<br>Thigh_L<br>Leg_R<br>Leg_L<br>Knee_R<br>Knee_L<br>Torso<br>Chest<br>Head<br>Shoulder_R<br>Shoulder_L<br>Arm_R<br>Arm_L<br>Hand_R<br>Hand_L<br>Tool_R<br>Tool_L<br>Elbow_R<br>Elbow_L | 1.18.2-Forge | >=0.4.1 | May need to adjust the camera offset yourself |  
+| Model Mod ID | Mod Model Part | Mod Loader | Supported Versions | Notes |
+| :----------: | :------------- | :--------: | :------- | :---- |
+| `minecraft` | head<br>hat<br>body<br>leftArm<br>rightArm<br>leftLeg<br>rightLeg<br>leftSleeve<br>rightSleeve<br>leftPants<br>rightPants<br>jacket | `fabric`<br>`forge` | `realcamera`: `>=0.4.0-alpha`<br>`minecraft`: `*` | |
+| `epicfight` | Root<br>Thigh_R<br>Thigh_L<br>Leg_R<br>Leg_L<br>Knee_R<br>Knee_L<br>Torso<br>Chest<br>Head<br>Shoulder_R<br>Shoulder_L<br>Arm_R<br>Arm_L<br>Hand_R<br>Hand_L<br>Tool_R<br>Tool_L<br>Elbow_R<br>Elbow_L | `forge` | `realcamera`: `>=0.4.1-alpha`<br>`minecraft`: `1.18.2`<br>`epicfight`: `>=18.2.2-beta` | |  
 
-**If you would like to bind the camera to a model part whose mod is not listed above, you can contact the author to [make it compatible with Real Camera](https://github.com/xTracr/RealCamera/wiki/Compatible-With-Real-Camera)!**
+> Note: Sometimes you may need to adjust the camera offset yourself.
+
+> **If you would like to bind the camera to a model part whose mod is not listed above, you can contact the author to [make it compatible with Real Camera](https://github.com/xTracr/RealCamera/wiki/Compatible-With-Real-Camera)!**
