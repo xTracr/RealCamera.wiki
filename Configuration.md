@@ -1,15 +1,5 @@
 # Configuration #
 
-## For users of 1.19.2 ##
-
-**(or those who wish to modify the config file)**  
-The config screen in version 1.19.2 may not work properly, and we will not fix it. Therefore, the only way to configure `Real Camera` is by modifying the config file directly.  
-To do so, navigate to `YourMCVersionDirectory\config\realcamera.json`. We recommend creating a backup copy of the file if you have previously modified it, as it may be reset when the game fails to load or save it.
-
-### Save and Load ###
-
-There are no dedicated keys or buttons for loading, but you can press the `Toggle Camera` key to load the current `realcamera.json` file. Any changes you make to the config (such as adjusting the camera offset) will be automatically saved by the game.
-
 ## Compatibility Category ##
 
 <img decoding="async" src="https://github.com/xTracr/RealCamera/assets/57320980/66bf4a3a-16ff-44b8-a987-b0ac5fe1697f" width="70%">
@@ -27,3 +17,7 @@ The following are the valid values for `Model Mod ID` and `Mod Model Part`. (**P
 > Note: Sometimes you may need to adjust the camera offset yourself.
 
 > **If you would like to bind the camera to a model part whose mod is not listed above, you can contact the author to [make it compatible with Real Camera](https://github.com/xTracr/RealCamera/wiki/Compatible-With-Real-Camera)!**
+
+## Disable Settings Category ##
+
+WIP
