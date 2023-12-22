@@ -1,6 +1,16 @@
 # Configuration #
 
-## Compatibility Category ##
+## Experimental Feature (0.6+) ##
+
+### Model View Screen ###
+
+To open the screen, you'd first set the key bind of `Open Model View GUI`. 
+
+<img decoding="async" src="https://github.com/xTracr/RealCamera/assets/57320980/85a993db-5596-48dd-8774-c8bee983b6ca" width="70%">
+
+In this screen, you can drag the mouse with its left button held to rotate, right button drag to translate, and scroll the mouse to zoom in or out. Meanwhile, you can scroll with left Alt held to toggle the layers of the plane selected.
+
+## Compatibility Category (Will be deprecated in future 0.6+ versions) ##
 
 <img decoding="async" src="https://github.com/xTracr/RealCamera/assets/57320980/66bf4a3a-16ff-44b8-a987-b0ac5fe1697f" width="70%">
 
