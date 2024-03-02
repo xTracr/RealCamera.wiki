@@ -8,7 +8,3 @@
 
 * [Configuration](./Configuration)
 * [Tips](./Tips-For-Users)
-
-### For Developers ###
-
-* [Make your model mod compatible with Real Camera](./Compatible-With-Real-Camera)
